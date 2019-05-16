@@ -1,1 +1,1 @@
-Welcome to the ExtDownloader wiki!
+Welcome to the EDMDownloader wiki!
